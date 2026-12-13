@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dracula-dark">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Startpage</title>
+	<link rel="stylesheet" href="/src/styles/main.css">
+	<link rel="icon" href="/src/icons/icon.svg" type="image/x-icon" />
+</head>
+<body>
+
+	<button id="settings-toggle" class="settings-btn" aria-label="Open Settings">
+		<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+			<circle cx="12" cy="12" r="3"></circle>
+			<path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+		</svg>
+	</button>
+
+	<button id="theme-mode-toggle" class="theme-mode-btn" aria-label="Theme: Auto (system)" title="Theme: Auto (system)">
+		<svg class="icon-auto" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg>
+		<svg class="icon-light" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+		<svg class="icon-dark" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+	</button>
+
+	<button id="help-toggle" class="help-btn" aria-label="Open Help Guide">
+		<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+			<circle cx="12" cy="12" r="10"></circle>
+			<path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+			<line x1="12" y1="17" x2="12.01" y2="17"></line>
+		</svg>
+	</button>
+
+	<main class="dashboard-container">
+		
+		<section class="content-card">
+			<header class="card-header">
+				<h1 class="greeting-title">Hola</h1>
+				<p id="datetime-display" class="datetime-text">Sunday, 12:00:00 | 01/01/2020</p>
+			</header>
+
+			<div class="search-wrapper">
+				<div class="search-input-container">
+					<svg class="search-field-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+						<circle cx="11" cy="11" r="8"></circle>
+						<line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+					</svg>
+					<input type="text" id="search-input" class="search-field" placeholder="Search with Google" autofocus autocomplete="off">
+					<div id="search-ghost" class="search-ghost"></div>
+				</div>
+				<div id="search-suggestions" class="suggestions-overlay"></div>
+			</div>
+
+			<div class="bookmark-grid">
+				
+				<div class="bookmark-category">
+					<h2 class="category-title">~/personal</h2>
+					<ul class="bookmark-list">
+						<li><a href="https://mail.google.com">Gmail</a></li>
+						<li><a href="https://drive.google.com">Drive</a></li>
+						<li><a href="https://calendar.google.com">Calendar</a></li>
+						<li><a href="https://youtube.com">YouTube</a></li>
+						<li><a href="https://reddit.com">Reddit</a></li>
+					</ul>
+				</div>
+
+				<div class="bookmark-category">
+					<h2 class="category-title">~/utilidades</h2>
+					<ul class="bookmark-list">
+						<li><a href="https://claude.ai">Claude</a></li>
+						<li><a href="https://gemini.google.com/app?hl=es">Gemini</a></li>
+						<li><a href="https://docs.google.com">Docs</a></li>
+					</ul>
+				</div>
+
+				<div class="bookmark-category">
+					<h2 class="category-title">~/investigacion</h2>
+					<ul class="bookmark-list">
+						<li><a href="https://consensus.app">Consensus</a></li>
+						<li><a href="https://bibliotecas.uc.cl">UC Biblioteca</a></li>
+						<li><a href="https://annas-archive.gl/">Anna's Archive</a></li>
+						<li><a href="https://z-lib.sk/">Z-Library</a></li>
+						<li><a href="https://sci-hub.ru/">Sci-Hub</a></li>
+					</ul>
+				</div>
+
+				<div class="bookmark-category">
+					<h2 class="category-title">~/intereses</h2>
+					<ul class="bookmark-list">
+						<li><a href="https://www.tone3000.com/">TONE3000</a></li>
+						<li><a href="https://www.reddit.com/r/Bass/">r/Bass</a></li>
+						<li><a href="https://listen.tidal.com">Tidal</a></li>
+						<li><a href="https://arkhamhorror.app/">Arkham Horror</a></li>
+						<li><a href="https://endstep.cc/">Endstep</a></li>
+					</ul>
+				</div>
+
+			</div>
+		</section>
+
+		<section class="sidebar-panel">
+			<div id="weather-box" class="weather-box"></div>
+
+			<div class="image-frame">
+				<img src="/src/assets/images/img1.webp" alt="Ghost in the Shell" class="display-image">
+			</div>
+					</section>
+
+	</main>
+
+	<dialog id="settings-modal" class="config-modal">
+		<div class="modal-content">
+			<header class="modal-header">
+				<h2 class="modal-title">Preferences Configuration</h2>
+				<button id="settings-close" class="close-btn" aria-label="Close Settings">&times;</button>
+			</header>
+			<hr class="modal-divider">
+			<form class="config-form" method="dialog">
+				<div class="form-group">
+					<label>Default Web Search Engine</label>
+					<select id="search-engine-select" class="form-select">
+						<option value="https://www.google.cl/search?q=">Google</option>
+						<option value="https://duckduckgo.com/?q=">DuckDuckGo</option>
+						<option value="https://search.brave.com/search?q=">Brave Search</option>
+					</select>
+				</div>
+
+				<div class="form-group">
+					<label>Preferred Dark Theme</label>
+					<select id="dark-theme-select" class="form-select">
+						<option value="dracula">Dracula</option>
+						<option value="catppuccin-mocha">Catppuccin Mocha</option>
+						<option value="gruvbox-dark">Gruvbox Dark</option>
+						<option value="nord-dark">Nord Dark</option>
+						<option value="evergreen-dark">Evergreen Dark</option>
+						<option value="tokyonight-dark">Tokyo Night Dark</option>
+						<option value="onedark">One Dark</option>
+						<option value="rosepine-dark">Rosé Pine Dark</option>
+						<option value="ayu-dark">Ayu Dark</option>
+					</select>
+				</div>
+
+				<div class="form-group">
+					<label>Preferred Light Theme</label>
+					<select id="light-theme-select" class="form-select">
+						<option value="alucard">Alucard</option>
+						<option value="catppuccin-latte">Catppuccin Latte</option>
+						<option value="gruvbox-light">Gruvbox Light</option>
+						<option value="nord-light">Nord Light</option>
+						<option value="evergreen-light">Evergreen Light</option>
+						<option value="tokyonight-light">Tokyo Night Light</option>
+						<option value="onelight">One Light</option>
+						<option value="rosepine-light">Rosé Pine Dawn</option>
+						<option value="ayu-light">Ayu Light</option>
+					</select>
+				</div>
+			</form>
+		</div>
+	</dialog>
+
+	<dialog id="help-modal" class="config-modal">
+		<div class="modal-content">
+			<header class="modal-header">
+				<h2 class="modal-title">Commands & Shortcuts</h2>
+				<button id="help-close" class="close-btn" aria-label="Close Help Guide">&times;</button>
+			</header>
+			<hr class="modal-divider">
+			<div class="help-body">
+				<h3 class="help-section-title">Search Prefixes</h3>
+				<ul class="help-guide-list">
+					<li><span class="help-key">s/</span> Default Web Search</li>
+					<li><span class="help-key">g/</span> Gemini Search</li>
+					<li><span class="help-key">y/</span> YouTube Search</li>
+					<li><span class="help-key">r/</span> Reddit Search</li>
+					<li><span class="help-key">i/</span> Google Images Search</li>
+				</ul>
+
+				<h3 class="help-section-title">Keyboard Shortcuts</h3>
+				<ul class="help-guide-list">
+					<li><span class="help-key">Space</span> Focus Search Bar</li>
+					<li><span class="help-key">Ctrl + C</span> Clear Input Bar</li>
+					<li><span class="help-key">Ctrl + Shift + S</span> Cycle Theme (Auto / Light / Dark)</li>
+					<li><span class="help-key">Up / Down</span> Navigate Suggestions Dropdown</li>
+					<li><span class="help-key">Enter</span> Confirm Selection / Search</li>
+					<li><span class="help-key">Esc</span> Close Active Menus / Modals</li>
+				</ul>
+			</div>
+		</div>
+	</dialog>
+
+	<script type="module" src="/src/ts/main.ts"></script>
+</body>
+</html>
