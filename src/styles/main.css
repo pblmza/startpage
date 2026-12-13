@@ -129,3 +129,110 @@ ul {
 		border: 1px solid var(--drx-color-highlight);
 	}
 }
+
+/* ==========================================================================
+   MÓVIL: teléfonos (≤ 620px)
+   ========================================================================== */
+@media (max-width: 620px) {
+	body {
+		padding: 4.75rem 1rem 2rem;
+	}
+
+	.dashboard-container {
+		gap: 1rem;
+		min-width: 0;
+	}
+
+	.content-card {
+		border: none !important;
+		gap: 1.5rem !important;
+		min-width: 0;
+	}
+
+	.greeting-title {
+		font-size: 1.9rem;
+	}
+
+	.datetime-text {
+		font-size: 0.95rem;
+	}
+
+	/* 16px evita que iOS haga zoom al enfocar el buscador */
+	.search-field {
+		font-size: 16px;
+		height: 48px;
+	}
+
+	.bookmark-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+		gap: 1.75rem 1rem !important;
+		padding: 0 0.25rem !important;
+	}
+
+	.category-title {
+		font-size: 1.05rem;
+		margin-bottom: 0.6rem;
+		overflow-wrap: anywhere;
+	}
+
+	.bookmark-list {
+		padding-left: 0.5rem;
+	}
+
+	.bookmark-list li {
+		margin-bottom: 0;
+		line-height: 1.3;
+	}
+
+	/* área táctil cómoda (~40px de alto por enlace) */
+	.bookmark-list a {
+		display: block;
+		padding: 0.55rem 0;
+		font-size: 1rem;
+		overflow-wrap: anywhere;
+	}
+
+	.bookmark-list a:hover {
+		padding-left: 0;
+	}
+
+	.weather-box {
+		padding: 0.8rem 1rem;
+	}
+
+	.weather-sub {
+		overflow-wrap: anywhere;
+	}
+
+	/* los botones dejan de flotar: quedan arriba y se desplazan con la página */
+	.settings-btn,
+	.theme-mode-btn,
+	.help-btn {
+		position: absolute;
+	}
+
+	/* el botón de ayuda pasa arriba junto a tema y ajustes para no tapar el clima */
+	.help-btn {
+		top: 1.5rem;
+		bottom: auto;
+		right: 7.5rem;
+	}
+}
+
+/* Teléfonos angostos (≤ 400px): letra algo menor para mantener 2 columnas */
+@media (max-width: 400px) {
+	.category-title {
+		font-size: 0.95rem;
+	}
+
+	.bookmark-list a {
+		font-size: 0.95rem;
+	}
+}
+
+/* Muy angostos (≤ 330px): una sola columna */
+@media (max-width: 330px) {
+	.bookmark-grid {
+		grid-template-columns: 1fr !important;
+	}
+}

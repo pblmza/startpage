@@ -49,6 +49,12 @@ function initHelpModal(): void {
 }
 
 document.addEventListener('DOMContentLoaded', async () => {
+	// En pantallas táctiles no enfocar el buscador al cargar: evita que se abra el teclado y que la página salte hacia abajo
+	if (window.matchMedia('(pointer: coarse)').matches) {
+		const si = document.getElementById('search-input') as HTMLInputElement | null;
+		si?.blur();
+		window.scrollTo(0, 0);
+	}
 	initThemes();
 	initSettings();
 	initWeather();
