@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+	<!-- "~/" = carpeta de inicio en la terminal: mismo lenguaje que los títulos ~/personal, ~/utilidades... -->
+	<rect x="2" y="2" width="60" height="60" rx="14" fill="#21222C" stroke="#44475A" stroke-width="2"/>
+	<path d="M11 37 C15 28 20 28 24.5 33 C29 38 33 38 37 29" fill="none" stroke="#BD93F9" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+	<path d="M42 48 L53 16" fill="none" stroke="#FF79C6" stroke-width="5.5" stroke-linecap="round"/>
+</svg>
