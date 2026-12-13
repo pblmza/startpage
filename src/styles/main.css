@@ -106,7 +106,6 @@ ul {
 
 	.sidebar-panel {
 		height: auto !important;
-		order: -1; /* en una columna, el clima va arriba */
 	}
 }
 
